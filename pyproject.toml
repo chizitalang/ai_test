@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "gp-cobra-distribution-evk"
+version = "1.4.1"
+description = "1.4.1-dev0003"
+authors = ["Xide Wang <xide.wang@gpixel.com>",]
+
+[[tool.poetry.source]]
+name = "gpixel"
+url = "http://mirrors.aliyun.com/pypi/simple/"
+
+[[tool.poetry.source]]
+name = "gpixel-internal"
+url = "http://mirrors.aliyun.com/pypi/simple/"
+
+[tool.poetry.dependencies]
+python = "^3.11, <3.13"
+jupyterlab = "^4.0.9"
+pyside6 = "^6.9.1"
+
+[tool.poetry.group.dev.dependencies]
+teamcity-messages = "*"
